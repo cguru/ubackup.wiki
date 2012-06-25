@@ -12,4 +12,15 @@ This software use a private cloud system(kt ucloud)
 
 It consists of two parts. First tar archiving. Second uploading ucloud(time stamp directory)
 
-# 
+# mile stone
+
+1. Adoption of xauth.
+
+2. Restore option
+
+3. Backup without tar.
+
+4. Applying attributes.
+
+5. Encryption.
+
