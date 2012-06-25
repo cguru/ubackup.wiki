@@ -24,3 +24,6 @@ It consists of two parts. First tar archiving. Second uploading ucloud(time stam
 
 5. Encryption.
 
+# for more information
+
+Just query me. Http://fb.com/jameschulsunglee
