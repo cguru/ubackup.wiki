@@ -8,4 +8,8 @@ This software use a private cloud system(kt ucloud)
 
  Therefore you should have an account ucloud.
 
+# how's it going.
+
+It consists of two parts. First tar archiving. Second uploading ucloud(time stamp directory)
+
 # 
